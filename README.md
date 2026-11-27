@@ -4,6 +4,8 @@ A two-piece PETG holder for a 71 mm kids’ Hydro Flask and a 26.5 mm wooden bed
 
 ![Front and rear of the assembled dark-green and black cradle with small brown and yellow service marks](assembly.png)
 
+The [structural print candidate](structural-test/README.md) revises the open shell and the dovetail bearing. It includes one-color PETG and PLA plates and a compact attachment coupon.
+
 ## Open the design
 
 - **Print or adjust the colors.** Open [the editable Bambu Studio plate](cup-holder.3mf). Both parts fit on one plate, cup upright and clip crown-down. The project uses a 0.4 mm main nozzle, 0.20 mm layers, three walls, 15% gyroid, and supports off.
