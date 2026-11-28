@@ -8,6 +8,8 @@ The [structural print candidate](structural-test/README.md) revises the open she
 
 The [pointed window variant](pointed-pattern/README.md) uses the same mount with a staggered pattern cut through the cup walls.
 
+The [armored shell](armored-shell/README.md) adds a visor brow, forked side ribs and a split ridge that aligns across the mounted joint.
+
 ## Open the design
 
 - **Print or adjust the colors.** Open [the editable Bambu Studio plate](cup-holder.3mf). Both parts fit on one plate, cup upright and clip crown-down. The project uses a 0.4 mm main nozzle, 0.20 mm layers, three walls, 15% gyroid, and supports off.
