@@ -2,6 +2,8 @@
 
 A two-piece PETG holder for a 71 mm kids’ Hydro Flask and a 26.5 mm wooden bed rail. A covered dovetail joins the open-sided cradle to the clip. The bottle sits in a sloped drain pan, and the scalloped rim leaves room to grip it. **v1.0.0 is the first complete test version.** The rail fit and covered dovetail were checked with a printed coupon. Full-assembly fit and load testing are pending.
 
+**[Current four-color Cup Holder](level-rim/service-markings/README.md)** — open the level-rim CAD, the corrected one-plate PETG slice, the flank coupon, or the CAD and slicer pictures.
+
 ![Front and rear of the assembled dark-green and black cradle with small brown and yellow service marks](assembly.png)
 
 The [structural print candidate](structural-test/README.md) revises the open shell and the dovetail bearing. It includes one-color PETG and PLA plates and a compact attachment coupon.
