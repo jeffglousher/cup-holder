@@ -14,6 +14,8 @@ The [open-front bottle cradle](bottle-cradle/README.md) lowers the hand opening 
 
 The [higher-front cradle](retained-cradle/README.md) wraps farther around the bottle. Its front wall is 45.5 mm high, with a 42.9 mm opening measured 60 mm above the pan.
 
+The [level-rim cradle](level-rim/README.md) keeps that front opening and provides one horizontal top face around three quarters of the bottle. Its X2D plate uses the Standard process with 15% gyroid.
+
 ## Open the design
 
 - **Print or adjust the colors.** Open [the editable Bambu Studio plate](cup-holder.3mf). Both parts fit on one plate, cup upright and clip crown-down. The project uses a 0.4 mm main nozzle, 0.20 mm layers, three walls, 15% gyroid, and supports off.
