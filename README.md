@@ -35,7 +35,7 @@ The filament order is black, dark brown, yellow and dark green PETG. Black forms
 
 The cup opening is 74 mm. The jaw opening is 27.3 mm. The floor slopes toward a 6.5 mm drain. The slide has 0.12 mm nominal flank clearance.
 
-1. Fit two M3 × 5 mm heat-set inserts with 4.2 mm knurled outside diameter into the cup’s round 3.9 mm through-bore, one from each side. The nominal recess is 2.4 mm below the angled flank at the bore centerline. Check the insert against your hardware before heating.
+1. Fit two M3 × 5 mm heat-set inserts with 4.2 mm knurled outside diameter into the cup’s round 3.9 mm through-bore, one from each side. The bore is straight through. Set insertion depth during assembly. The nominal target for the outer end of each insert is 2.4 mm below the angled flank, measured along the bore centerline. Verify the depth and screw engagement with your hardware on a coupon.
 2. Slide the dovetail together until the cover lip sits flush. From each outside face of the clip, fit an M3 × 16 mm socket-head screw through the head recess and shank clearance into the corresponding insert.
 3. Seat the clip over the rail. Check the seating, bottle removal and drainage before leaving a filled bottle in place.
 
