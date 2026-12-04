@@ -1,5 +1,7 @@
 # Four-color Cup Holder
 
+**Service Markings finish.** Download the [assembly STEP in millimeters](Service-Markings.step) for the cradle and clip geometry. Use the Studio plate below for the painted stripes and service markings. [Fit, hardware and Sunflower finish](../../README.md)
+
 ![Assembled green cup and clip with a black foot, brown stripes and two yellow side markings](assembly.png)
 
 [Limo CAD assembly](../Cup%20Holder.limo) · [Bambu Studio plate](cup-holder.3mf) · [Four-color flank coupon](four-color-flank.gcode.3mf) · [Rim finish coupon](../rim-finish-coupon.gcode.3mf)
